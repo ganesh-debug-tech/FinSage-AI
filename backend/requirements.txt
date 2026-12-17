@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# FinSage AI - backend dependencies
+# Core framework, PostgreSQL/SQLAlchemy stack, Alembic migrations and
+# authentication (Argon2id hashing + PyJWT).
+# Later phases append: pandas, scikit-learn, LLM HTTP client.
+# ---------------------------------------------------------------------------
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+python-dotenv==1.2.4
+alembic==1.20.1
+pwdlib[argon2]==0.4.2
+PyJWT==2.15.1
+email-validator==2.4.0
